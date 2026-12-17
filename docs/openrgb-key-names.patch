@@ -1,0 +1,34 @@
+diff --git a/RGBController/RGBControllerKeyNames.cpp b/RGBController/RGBControllerKeyNames.cpp
+index 0484e2d..4dae7b0 100644
+--- a/RGBController/RGBControllerKeyNames.cpp
++++ b/RGBController/RGBControllerKeyNames.cpp
+@@ -209,3 +209,12 @@ const char* KEY_ES_OPEN_QUESTION_MARK = "Key: ¿/¡";
+ const char* KEY_ES_TILDE              = "Key: ´/¨";
+ const char* KEY_ES_ENIE               = "Key: Ñ";
+ const char* KEY_BR_TILDE              = "Key: ~";
++
++const char* KEY_TR_G_BREVE            = "Key: ğ";
++const char* KEY_TR_U_DIAERESIS        = "Key: ü";
++const char* KEY_TR_DOTLESS_I          = "Key: ı";
++const char* KEY_TR_S_CEDILLA          = "Key: ş";
++const char* KEY_TR_I_DOTTED           = "Key: İ";
++const char* KEY_TR_O_DIAERESIS        = "Key: ö";
++const char* KEY_TR_C_CEDILLA          = "Key: ç";
++const char* KEY_TR_LESS_THAN          = "Key: < >";
+diff --git a/RGBController/RGBControllerKeyNames.h b/RGBController/RGBControllerKeyNames.h
+index cdf7e8d..66d9677 100644
+--- a/RGBController/RGBControllerKeyNames.h
++++ b/RGBController/RGBControllerKeyNames.h
+@@ -209,3 +209,12 @@ extern const char* KEY_ES_OPEN_QUESTION_MARK;
+ extern const char* KEY_ES_TILDE;
+ extern const char* KEY_ES_ENIE;
+ extern const char* KEY_BR_TILDE;
++
++extern const char* KEY_TR_G_BREVE;
++extern const char* KEY_TR_U_DIAERESIS;
++extern const char* KEY_TR_DOTLESS_I;
++extern const char* KEY_TR_S_CEDILLA;
++extern const char* KEY_TR_I_DOTTED;
++extern const char* KEY_TR_O_DIAERESIS;
++extern const char* KEY_TR_C_CEDILLA;
++extern const char* KEY_TR_LESS_THAN;
